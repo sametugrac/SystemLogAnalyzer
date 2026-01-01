@@ -1,0 +1,164 @@
+{
+  "analysis_date": "2026-01-01T13:39:53.806970",
+  "summary": {
+    "total_errors": 53,
+    "total_warnings": 313,
+    "total_critical": 0,
+    "patterns_detected": 8
+  },
+  "detected_patterns": {
+    "service": 462,
+    "driver": 262,
+    "memory": 124,
+    "security": 147,
+    "update": 13,
+    "disk": 91,
+    "cpu": 3,
+    "network": 12
+  },
+  "predictions": [
+    {
+      "category": "service",
+      "severity": "medium",
+      "prediction": "Servis başlatma sorunları - Bazı özellikler çalışmayabilir",
+      "occurrence_count": 462,
+      "confidence": 100,
+      "recommendation": "Sorunlu servisleri yeniden başlatın, bağımlılıkları kontrol edin"
+    },
+    {
+      "category": "driver",
+      "severity": "medium",
+      "prediction": "Sürücü uyumluluk sorunları - Donanım çalışmayabilir",
+      "occurrence_count": 262,
+      "confidence": 100,
+      "recommendation": "Sürücüleri güncelleyin veya önceki sürüme geri dönün"
+    },
+    {
+      "category": "memory",
+      "severity": "high",
+      "prediction": "Bellek problemi - Sistem yavaşlaması veya çökme riski",
+      "occurrence_count": 124,
+      "confidence": 100,
+      "recommendation": "Bellek testleri yapın (Windows Memory Diagnostic), gereksiz programları kapatın"
+    },
+    {
+      "category": "security",
+      "severity": "critical",
+      "prediction": "Güvenlik tehdidi - Yetkisiz erişim girişimleri",
+      "occurrence_count": 147,
+      "confidence": 100,
+      "recommendation": "Antivirüs taraması yapın, şifreleri değiştirin, güvenlik güncellemelerini yükleyin"
+    },
+    {
+      "category": "update",
+      "severity": "medium",
+      "prediction": "Güncelleme sorunları - Sistem güvenlik açıkları devam edebilir",
+      "occurrence_count": 13,
+      "confidence": 100,
+      "recommendation": "Windows Update sorun gidericisini çalıştırın, manuel güncelleme deneyin"
+    },
+    {
+      "category": "disk",
+      "severity": "critical",
+      "prediction": "Disk arızası riski - Veri kaybı olabilir",
+      "occurrence_count": 91,
+      "confidence": 100,
+      "recommendation": "CHKDSK çalıştırın, disk alanını temizleyin ve yedekleme yapın"
+    },
+    {
+      "category": "network",
+      "severity": "medium",
+      "prediction": "Ağ bağlantı sorunları - İnternet kesintileri olabilir",
+      "occurrence_count": 12,
+      "confidence": 100,
+      "recommendation": "Ağ sürücülerini güncelleyin, router/modem yeniden başlatın"
+    },
+    {
+      "category": "frequent_error",
+      "severity": "high",
+      "prediction": "Microsoft-Windows-GroupPolicy kaynağından sık hata - Sistem kararsızlığı",
+      "source": "Microsoft-Windows-GroupPolicy",
+      "occurrence_count": 13,
+      "confidence": 65,
+      "recommendation": "Microsoft-Windows-GroupPolicy servisini yeniden başlatın veya güncelleyin"
+    },
+    {
+      "category": "time_pattern",
+      "severity": "medium",
+      "prediction": "2026-01-01 13 saatlerinde yoğun hata aktivitesi",
+      "occurrence_count": 1480,
+      "confidence": 70,
+      "recommendation": "Bu saatlerde sistem yükünü azaltın veya görevler planlayın"
+    },
+    {
+      "category": "time_pattern",
+      "severity": "medium",
+      "prediction": "2025-12-29 10 saatlerinde yoğun hata aktivitesi",
+      "occurrence_count": 557,
+      "confidence": 70,
+      "recommendation": "Bu saatlerde sistem yükünü azaltın veya görevler planlayın"
+    },
+    {
+      "category": "time_pattern",
+      "severity": "medium",
+      "prediction": "2025-12-29 20 saatlerinde yoğun hata aktivitesi",
+      "occurrence_count": 381,
+      "confidence": 70,
+      "recommendation": "Bu saatlerde sistem yükünü azaltın veya görevler planlayın"
+    }
+  ],
+  "top_errors": [
+    {
+      "source": "Microsoft-Windows-GroupPolicy",
+      "count": 13
+    },
+    {
+      "source": "SideBySide",
+      "count": 10
+    },
+    {
+      "source": "Service Control Manager",
+      "count": 9
+    },
+    {
+      "source": "DCOM",
+      "count": 5
+    },
+    {
+      "source": "NETLOGON",
+      "count": 3
+    },
+    {
+      "source": "Microsoft-Windows-RestartManager",
+      "count": 3
+    },
+    {
+      "source": "Microsoft-Windows-TPM-WMI",
+      "count": 2
+    },
+    {
+      "source": "Microsoft-Windows-HAL",
+      "count": 2
+    },
+    {
+      "source": "volsnap",
+      "count": 1
+    },
+    {
+      "source": "Microsoft-Windows-WindowsUpdateClient",
+      "count": 1
+    }
+  ],
+  "recommendations": [
+    "[MEDIUM] Servis başlatma sorunları - Bazı özellikler çalışmayabilir - Sorunlu servisleri yeniden başlatın, bağımlılıkları kontrol edin",
+    "[MEDIUM] Sürücü uyumluluk sorunları - Donanım çalışmayabilir - Sürücüleri güncelleyin veya önceki sürüme geri dönün",
+    "[MEDIUM] Güncelleme sorunları - Sistem güvenlik açıkları devam edebilir - Windows Update sorun gidericisini çalıştırın, manuel güncelleme deneyin",
+    "[MEDIUM] Ağ bağlantı sorunları - İnternet kesintileri olabilir - Ağ sürücülerini güncelleyin, router/modem yeniden başlatın",
+    "[MEDIUM] 2026-01-01 13 saatlerinde yoğun hata aktivitesi - Bu saatlerde sistem yükünü azaltın veya görevler planlayın",
+    "[MEDIUM] 2025-12-29 10 saatlerinde yoğun hata aktivitesi - Bu saatlerde sistem yükünü azaltın veya görevler planlayın",
+    "[MEDIUM] 2025-12-29 20 saatlerinde yoğun hata aktivitesi - Bu saatlerde sistem yükünü azaltın veya görevler planlayın",
+    "[HIGH] Bellek problemi - Sistem yavaşlaması veya çökme riski - Bellek testleri yapın (Windows Memory Diagnostic), gereksiz programları kapatın",
+    "[HIGH] Microsoft-Windows-GroupPolicy kaynağından sık hata - Sistem kararsızlığı - Microsoft-Windows-GroupPolicy servisini yeniden başlatın veya güncelleyin",
+    "[CRITICAL] Güvenlik tehdidi - Yetkisiz erişim girişimleri - Antivirüs taraması yapın, şifreleri değiştirin, güvenlik güncellemelerini yükleyin"
+  ]
+}
